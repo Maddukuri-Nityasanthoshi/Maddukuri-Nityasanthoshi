@@ -2,9 +2,11 @@
 
 ## About Me
 
-Built AI and Machine Learning projects including Emotion Recognition, Bank Cheque OCR, Stroke Risk Prediction, and Fake Profile Detection using Python, TensorFlow, OpenCV, and Scikit-Learn.
+Aspiring Software Engineer with hands-on experience in Java, Python, Machine Learning, Deep Learning, OCR, and Computer Vision. Passionate about building real-world applications and solving complex problems through software development, artificial intelligence, and data-driven solutions.
 
-💻 Skilled in:
+Seeking Software Engineering, Java Development, AI/ML, and Full-Stack Development opportunities to apply my technical skills, contribute to impactful projects, and grow as a software professional.
+
+💻 Core Skills:
 
 * Java
 * Python
@@ -25,7 +27,7 @@ Built AI and Machine Learning projects including Emotion Recognition, Bank Chequ
 
 Tech Stack: Python, TensorFlow, Keras, OpenCV, CNN, NumPy, Pandas
 
-EmotionVox is an AI-powered emotion recognition system that analyzes facial expressions to classify human emotions such as Happy, Sad, Angry, Fear, Surprise, and Neutral using deep learning techniques.
+EmotionVox is a deep learning-based speech emotion recognition system that analyzes audio features to classify emotions such as Happy, Sad, Angry, Fear, Surprise, and Neutral.
 
 ### 🏦 Automated Bank Cheque Extraction
 
