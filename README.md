@@ -11,6 +11,7 @@ Seeking Software Engineering, Java Development, AI/ML, and Full-Stack Developmen
 * Java
 * Python
 * SQL
+* OOP Concepts
 * HTML, CSS, JavaScript
 * Machine Learning
 * Deep Learning
