@@ -2,7 +2,7 @@
 
 ## About Me
 
-🎓 Computer Science Student passionate about Software Development, Artificial Intelligence, and Machine Learning.
+Built AI and Machine Learning projects including Emotion Recognition, Bank Cheque OCR, Stroke Risk Prediction, and Fake Profile Detection using Python, TensorFlow, OpenCV, and Scikit-Learn.
 
 💻 Skilled in:
 
@@ -17,25 +17,33 @@
 
 * Data Structures & Algorithms
 * Full Stack Development
-* Advanced Machine Learning
+* System Design Fundamentals
 
 ## Featured Projects
 
-### 🧠 Brain Stroke Risk Prediction using Machine Learning
+### 😊 EmotionVox - Real-time speech emotion recognition using Deep learning
 
-Developed a machine learning model to predict stroke risk using patient health data and predictive analytics.
+Tech Stack: Python, TensorFlow, Keras, OpenCV, CNN, NumPy, Pandas
 
-### 😊 Multi-Modal Emotion Recognition
-
-Built a deep learning system that recognizes emotions using multiple data modalities for improved accuracy.
+EmotionVox is an AI-powered emotion recognition system that analyzes facial expressions to classify human emotions such as Happy, Sad, Angry, Fear, Surprise, and Neutral using deep learning techniques.
 
 ### 🏦 Automated Bank Cheque Extraction
 
-Developed an OCR-based solution for extracting cheque details such as account number, IFSC code, payee name, and amount.
+Tech Stack: Python, OpenCV, EasyOCR/Tesseract OCR, Streamlit, Pandas, NumPy
+
+An OCR-based intelligent document processing system that automatically extracts cheque information including account number, payee name, amount, IFSC code, and bank details from cheque images.
+
+### 🧠 Brain Stroke Risk Prediction using Machine Learning
+
+Tech Stack: Python, Scikit-Learn, Pandas, NumPy, Matplotlib, Seaborn
+
+A machine learning application that predicts stroke risk by analyzing patient health records and lifestyle factors, helping identify high-risk cases through predictive analytics.
 
 ### 🔍 Fake Profile Detection using Artificial Neural Networks
 
-Implemented ANN-based classification models to identify fake social media profiles.
+Tech Stack: Python, TensorFlow, Keras, Pandas, NumPy, Scikit-Learn
+
+An ANN-based classification system designed to identify fake social media profiles by analyzing user behavior patterns and profile characteristics.
 
 ## Technical Skills
 
